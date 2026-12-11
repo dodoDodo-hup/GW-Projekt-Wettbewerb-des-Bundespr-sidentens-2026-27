@@ -11,6 +11,14 @@
 </head>
 <body>
 <main>
+  <form class="lockbar" id="lockform" autocomplete="off">
+    <span class="lockmsg" id="lockmsg" role="status" aria-live="polite"></span>
+    <label class="sr" for="pw">Passwort zum Bearbeiten</label>
+    <input type="password" id="pw" placeholder="Passwort" autocomplete="off">
+    <button type="submit" id="unlock">Entsperren</button>
+    <button type="button" id="lock" hidden>Sperren</button>
+  </form>
+
   <input class="title" id="title" type="text" value="Meine Notizen" placeholder="Überschrift eingeben" aria-label="Überschrift" maxlength="80">
 
   <section class="start" aria-label="Startseite">
@@ -27,9 +35,9 @@
     </div>
     <textarea id="editor" placeholder="Hier schreiben …" aria-label="Text des aktuellen Tabs"></textarea>
   </section>
-  <p class="hint">Alles wird automatisch in diesem Browser gespeichert.</p>
+  <p class="hint" id="hint">Verbinde …</p>
 </main>
 
-<script src="script.js"></script>
+<script type="module" src="script.js"></script>
 </body>
 </html>

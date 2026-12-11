@@ -42,6 +42,43 @@
     margin: 0 auto;
     padding: 40px 20px 56px;
   }
+  .lockbar {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0 0 14px;
+    font-family: var(--display);
+    font-size: .9rem;
+  }
+  .lockbar [hidden] { display: none; }
+  .lockbar input {
+    width: 150px;
+    padding: 7px 10px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: var(--panel);
+    color: var(--ink);
+    font: inherit;
+  }
+  .lockbar button {
+    appearance: none;
+    border: 1px solid var(--line);
+    background: transparent;
+    color: var(--ink);
+    font: inherit;
+    padding: 7px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  .lockbar button:hover { border-color: var(--a1); }
+  .lockbar input:focus-visible, .lockbar button:focus-visible { outline: 3px solid var(--a1); outline-offset: 2px; }
+  .lockmsg { color: var(--muted); }
+  .lockmsg.error { color: #c0392b; font-weight: 600; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .lockmsg.error { color: #ff8a7a; } }
+  :root[data-theme="dark"] .lockmsg.error { color: #ff8a7a; }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   .title {
     display: block;
     width: 100%;
@@ -198,6 +235,8 @@
   }
   textarea::placeholder { color: var(--muted); opacity: .7; }
   textarea:focus-visible { outline: 3px solid color-mix(in srgb, var(--accent, var(--a1)) 60%, transparent); outline-offset: 6px; border-radius: 4px; }
+  input[readonly], textarea[readonly] { cursor: default; }
+  .toolbar button:disabled { opacity: .45; cursor: not-allowed; }
   .hint { margin: 14px 2px 0; color: var(--muted); font-size: .9rem; font-family: var(--display); font-weight: 600; }
   @media (max-width: 520px) {
     main { padding: 24px 14px 40px; }
