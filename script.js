@@ -5,19 +5,13 @@ import { getFirestore, collection, doc, setDoc, onSnapshot } from "https://www.g
 const PASSWORD = "schlesien123";
 
 /* >>> HIER DEINE FIREBASE-DATEN EINTRAGEN (siehe Anleitung) <<< */
-const firebaseConfig = {apiKey: "AIzaSyBCKGgRwMtmXn-5KtAwX5edppDD24GWpvc",
+const firebaseConfig = {
+  apiKey: "AIzaSyBCKGgRwMtmXn-5KtAwX5edppDD24GWpvc",
   authDomain: "schlesischesessen.firebaseapp.com",
   projectId: "schlesischesessen",
   storageBucket: "schlesischesessen.firebasestorage.app",
   messagingSenderId: "385273733255",
   appId: "1:385273733255:web:ffe273a009c4dd4aae5822"
-};
-  apiKey: "DEIN_API_KEY",
-  authDomain: "DEIN_PROJEKT.firebaseapp.com",
-  projectId: "DEIN_PROJEKT",
-  storageBucket: "DEIN_PROJEKT.firebasestorage.app",
-  messagingSenderId: "DEINE_SENDER_ID",
-  appId: "DEINE_APP_ID"
 };
 
 (function () {
